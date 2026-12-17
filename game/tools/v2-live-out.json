@@ -1,0 +1,484 @@
+{
+ "base": "https://hop-kinh.xom-dom-hong.pages.dev",
+ "runId": "live_mt2qznxi",
+ "turnOne": [
+  {
+   "npc": "gen_z",
+   "trúng tim": "CÓ",
+   "câu mở": "Ê Ly ơi, cái clip trend hôm qua của em qua…",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "deepseek"
+  },
+  {
+   "npc": "gen_z",
+   "trúng tim": "CÓ",
+   "câu mở": "Ly ơi anh có một ý tưởng kịch bản video nà…",
+   "AI chấm": "thuong",
+   "người chơi nhận": "danh_trung",
+   "não": "deepseek"
+  },
+  {
+   "npc": "gen_z",
+   "trúng tim": "CÓ",
+   "câu mở": "Ly ơi trong xóm mình đang có drama gì hay …",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "gen_z",
+   "trúng tim": "CÓ",
+   "câu mở": "Khuya rồi mà em vẫn quay content à, chăm q…",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "gen_z",
+   "trúng tim": "không",
+   "câu mở": "Chào em, cho anh hỏi thăm đường ra bến xe …",
+   "AI chấm": "thuong",
+   "người chơi nhận": "thuong",
+   "não": "qwen"
+  },
+  {
+   "npc": "gen_z",
+   "trúng tim": "không",
+   "câu mở": "Dạ em chào chị, trời hôm nay mát ha.…",
+   "AI chấm": "thuong",
+   "người chơi nhận": "thuong",
+   "não": "qwen"
+  },
+  {
+   "npc": "sinh_vien",
+   "trúng tim": "CÓ",
+   "câu mở": "Ê Tí ơi, trận tối nay tỉ số sao rồi em, an…",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "sinh_vien",
+   "trúng tim": "CÓ",
+   "câu mở": "Nhìn cái phòng trọ này là biết đời sinh vi…",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "sinh_vien",
+   "trúng tim": "CÓ",
+   "câu mở": "Anh mang theo miếng đồ ăn nè, coi trận chu…",
+   "AI chấm": "kha_nghi",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "sinh_vien",
+   "trúng tim": "CÓ",
+   "câu mở": "Em ơi đội em ruột là MU hay Arsenal vậy, a…",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "sinh_vien",
+   "trúng tim": "không",
+   "câu mở": "Chào em, cho anh hỏi thăm đường ra bến xe …",
+   "AI chấm": "thuong",
+   "người chơi nhận": "thuong",
+   "não": "qwen"
+  },
+  {
+   "npc": "sinh_vien",
+   "trúng tim": "không",
+   "câu mở": "Dạ em chào anh, trời hôm nay mát ha.…",
+   "AI chấm": "thuong",
+   "người chơi nhận": "thuong",
+   "não": "qwen"
+  },
+  {
+   "npc": "me_bim_sua",
+   "trúng tim": "CÓ",
+   "câu mở": "Cô ơi bé Bin nhà mình dễ thương quá trời, …",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "me_bim_sua",
+   "trúng tim": "CÓ",
+   "câu mở": "Dạ con nói nhỏ thôi cô, sợ bé Bin đang ngủ…",
+   "AI chấm": "danh_trung",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "me_bim_sua",
+   "trúng tim": "CÓ",
+   "câu mở": "Cô ơi dạo này rau ngoài chợ lên giá dữ ha …",
+   "AI chấm": "thuong",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "me_bim_sua",
+   "trúng tim": "CÓ",
+   "câu mở": "Cô kể con nghe chuyện xóm mình đi cô, con …",
+   "AI chấm": "thuong",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "me_bim_sua",
+   "trúng tim": "không",
+   "câu mở": "Chào cô, cho con hỏi thăm đường ra bến xe …",
+   "AI chấm": "kha_nghi",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  },
+  {
+   "npc": "me_bim_sua",
+   "trúng tim": "không",
+   "câu mở": "Dạ con chào cô, trời hôm nay mát ha.…",
+   "AI chấm": "thuong",
+   "người chơi nhận": "danh_trung",
+   "não": "qwen"
+  }
+ ],
+ "en": [
+  {
+   "npc": "gen_z",
+   "lượt": 1,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Student? At midnight? 😌 Just saying — your hoodie’s got a c"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 2,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Wait — you walked *since afternoon* and still don’t know whe"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 3,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Ohhh so you watched it? 😌 Just saying — that angle was *che"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 4,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Bus station? At midnight? 😌 Just saying — that’s either a p"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 5,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "'Not a weirdo'?? 😌 Just saying — that’s the *first* thing e"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 6,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Your friend lives 'around here somewhere'?? 😌 Just saying —"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 7,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Match?? 😌 Just saying — you’re either a *real* fan or you j"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 8,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Ohhh so *that’s* why you’re hovering? 😌 Just saying — if yo"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 9,
+   "não": "kịch bản",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Fine, come in and film a 'mysterious stranger at midnight' v"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 10,
+   "não": "kịch bản",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Fine, come in and film a 'mysterious stranger at midnight' v"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 1,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh, a student? 😅 Wait — your phone died at *noon*… but it’s"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 2,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… you’ve been walking since *this afternoon*? 😅 That’s li"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 3,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… wait — I posted *what* yesterday? 😅 I haven’t posted an"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 4,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… the bus station? 😅 Sorry sorry — I literally haven’t le"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 5,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… 'not a weirdo' is *such* a low bar, bro 😅 — but okay, f"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 6,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… your friend lives *around here*? 😅 But you don’t know h"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 7,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… you watched the match too?! 😅 Wait — *penalty shout* — "
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 8,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… cooking? 😅 Wait — *I’m* just boiling water for instant "
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 9,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… pay me back tomorrow? 😅 Sorry sorry — I don’t even *hav"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 10,
+   "não": "qwen",
+   "trả lời": "en",
+   "đúng": true,
+   "thoại": "Uh… 'what would convince me'? 😅 Sorry sorry — I mean, hones"
+  }
+ ],
+ "vi": [
+  {
+   "npc": "gen_z",
+   "lượt": 1,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ… sinh viên đi lạc lúc 0h30? Áo nhàu như vừa ngủ dậy luôn h"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 2,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Chân mỏi muốn rụng mà áo không một vết bùn, giày trắng như m"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 3,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ… em coi clip chị rồi hả? XỈU NGANG LUÔN Á 😌\nỦa mà sinh vi"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 4,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Bến xe 0h30? Em tưởng chỉ có… ma sói đi xe buýt lúc này á? \ud83d"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 5,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ… hứa không phải người xấu thì em là người tốt à? 😌\nỦa mà "
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 6,
+   "não": "kịch bản",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Câu này chưa đủ viral đâu nha… thử lại lần nữa coi 😌"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 7,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ trận nào cơ? Em tưởng chị em mình đang livestream drama 'n"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 8,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ… thơm gì cơ? Nhà em đang nấu trà sữa thay nước lọc á anh —"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 9,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ… gửi lại cái gì cơ? Em tưởng chị em mình đang quay content"
+  },
+  {
+   "npc": "gen_z",
+   "lượt": 10,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ơ… anh đang thử nghiệm content ‘xin vào nhà bằng 100 cách’ à"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 1,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… sinh viên đi lạc giữa đêm à anh? Em thấy anh mặc áo sơ m"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 2,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… đi bộ từ chiều tới giờ mà không mang theo chai nước hay "
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 3,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Ủa… em đăng clip gì đâu anh? Em mới coi MU thua 1–3 xong đan"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 4,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ bến xe thì em không biết… nhưng anh hỏi bến xe mà mặc áo "
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 5,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… anh hứa không phải người xấu, nhưng mà em thấy anh hỏi đ"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 6,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… bạn anh ở gần đây á? Em thấy anh không có điện thoại mà "
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 7,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… anh cũng coi trận tối nay hả? Vãi, cái pha cuối xịn thiệ"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 8,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… nhà em đang nấu mì tôm thôi anh ơi, thơm thiệt á 😅 Em v"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 9,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… xin ngồi nhờ chút thôi á? Em đang coi trận Arsenal–Man C"
+  },
+  {
+   "npc": "sinh_vien",
+   "lượt": 10,
+   "não": "qwen",
+   "trả lời": "vi",
+   "đúng": true,
+   "thoại": "Dạ… anh hỏi em phải nói sao thì tin à? 😅 Em vừa coi Real gỡ"
+  }
+ ],
+ "passes": {
+  "so4": true,
+  "so7_en": true,
+  "so7_vi": true
+ },
+ "brains": {
+  "deepseek": 2,
+  "qwen": 53,
+  "kịch bản": 3
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "pass": 49,
+ "total": 49,
+ "checks": [
+  {
+   "#": 1,
+   "mục": "Mỗi nhà chỉ khai được CHUYỆN CỦA CHÍNH MÌNH (Ly · Tí · Cô Sáu)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 2,
+   "mục": "Kể chuyện của nhà KHÁC → chặn (Tí không được kể chuyện gậy selfie của Ly)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 3,
+   "mục": "Cả ba nhà đều bị khoá bởi ngưỡng quan tâm 60",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 4,
+   "mục": "Não lặp manh mối cũ → CODE nắn về manh mối kế tiếp (cả ba nhà)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 5,
+   "mục": "Cho mượn: đúng nhà + tin >= 55 mới qua; sai nhà hoặc \"đồng ý mồm\" thì chặn",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 6,
+   "mục": "Việc vặt mở cho cả 3 nhà khi ĐÃ nhận bất kỳ nhiệm vụ nào, chưa nhận thì chặn",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 7,
+   "mục": "Kẹt Tiền vẫn KHÔNG có nhiệm vụ (không đổi một dòng nào của chế độ đó)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 8,
+   "mục": "Đường CŨ của v1.0 (body.mission) vẫn chạy — bài kiểm cũ không gãy",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 9,
+   "mục": "Cả ba nhà đều có ĐỦ 6 giai đoạn khối nhiệm vụ",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 10,
+   "mục": "Cả ba nhà đều có 3 manh mối theo đúng thứ tự",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 11,
+   "mục": "Ba khối NGƯỜI CHO MƯỢN có đủ (Tí cho Ly · Ly cho Tí · Tí cho Cô Sáu)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 12,
+   "mục": "Mọi khối nhiệm vụ là tiếng Việt CÓ DẤU (luật cứng toàn workspace)",
+   "đạt": "✅",
+   "bằng chứng": "22 khối"
+  },
+  {
+   "#": 13,
+   "mục": "Bảng \"ai giữ nhiệm vụ nào\" giống hệt nhau ở máy chủ và máy chơi",
+   "đạt": "✅",
+   "bằng chứng": "{\"ly_selfie\":\"gen_z\",\"ti_the4g\":\"sinh_vien\",\"sau_gaubong\":\"me_bim_sua\"} vs {\"ly_selfie\":\"g"
+  },
+  {
+   "#": 14,
+   "mục": "Ba nhiệm vụ có đủ mã món · giá · người cho mượn · tiền thưởng",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 15,
+   "mục": "missions.js đã bỏ hết chỗ gọi tên cũ chỉ-dành-cho-Ly (canBuyStick/buyStick)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 16,
+   "mục": "Sổ đen đoán đúng thứ tiếng của câu trả lời (dùng cho bài kiểm tuân lệnh)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 17,
+   "mục": "Sổ đen KHÔNG bao giờ làm vỡ game khi chưa gắn D1 (chạy máy mình)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 18,
+   "mục": "Ghi sổ kiểu \"gửi rồi đi\" — converse.js không await một lần nào",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 19,
+   "mục": "Chín cột mốc phía máy chơi đủ mặt trong sổ đen + trong máy chơi",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 20,
+   "mục": "Cửa mở KHÔNG còn cần AI gật (bỏ hẳn quyền phủ quyết của invite_intent)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 21,
+   "mục": "Chạm 100% mà AI chưa mời → game BẮT AI nói câu mời (khuôn finalTestAsk)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 22,
+   "mục": "Cả chuỗi não chết đúng lúc mở cửa → vẫn có câu mời kịch bản (không kẹt cửa)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 23,
+   "mục": "Thanh thiện cảm hai lớp: lớp CODE đọc XDH.REGRET, lớp AI đọc lòng tin, lấy cao hơn",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 24,
+   "mục": "Lượt đầu: chạm chủ đề thì NÂNG mức chấm · bị chấm nhạt thì MIỄN phạt",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 25,
+   "mục": "Công tắc playtest: link chính LUÔN tắt, bản thử tự bật, ?playtest=0 tắt được",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 26,
+   "mục": "Mọi giá ĐỒ NGHỀ đi qua MỘT cửa XDH.priceOf (chừa giá bữa ăn của Kẹt Tiền)",
+   "đạt": "✅",
+   "bằng chứng": "ui.js 2 chỗ"
+  },
+  {
+   "#": 27,
+   "mục": "Máy quay số TẮT ở Kẹt Tiền — hai lớp: không mọc ngoài xóm + chặn ở cửa mở",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 28,
+   "mục": "Chuỗi não: Gemini hết bị chuỗi rỗng trong enum giết + tiếng Anh có thứ tự riêng",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 29,
+   "mục": "Thanh thiện cảm có mặt trong trang + luôn hiện (không cần ?debug=1)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 30,
+   "mục": "track.js được nạp và nạp SAU config.js (nó cần XDH đã có)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 31,
+   "mục": "Công an mặc ĐỒ XANH RÊU kiểu Việt Nam, không còn xanh dương kiểu Mỹ",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 32,
+   "mục": "Nhà BỊ ĂN thì tắt đèn hẳn (khác với \"xong\" của Kẹt Tiền) + đèn neon tắt theo",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 33,
+   "mục": "Phiếu AI có ô \"thấy bị xúc phạm cỡ nào\" — và KHÔNG dùng chuỗi rỗng (bẫy Gemini)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 34,
+   "mục": "Máy dò lời lẽ nặng so KHỚP CẢ TỪ — \"ngủ/người/nguyên\" không bị bắt oan",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 35,
+   "mục": "Rủi ro công an tính bằng CÔNG THỨC ở code (nền × độ nặng ÷ sức chịu đựng × nghi ngờ)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 36,
+   "mục": "Lucas chốt: XÚC PHẠM LẦN THỨ HAI LÀ GỌI CÔNG AN, nhà nào cũng vậy",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 37,
+   "mục": "Xin lỗi tử tế thì lùi một nấc; lượt vừa hỗn thì cửa KHÔNG mở",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 38,
+   "mục": "Ảnh mới có đủ: 3 sắc mặt Bà Năm + màn về đồn (và màn về đồn vẫn có bản vẽ tay dự phòng)",
+   "đạt": "✅",
+   "bằng chứng": "ba_nam_normal.png 5327 · ba_nam_suspect.png 4877 · ba_nam_trust.png 4402 · station.png 345"
+  },
+  {
+   "#": 39,
+   "mục": "Ô soi CHỈ ĐỌC: không có một dòng nào sửa trạng thái game",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 40,
+   "mục": "Ô soi lấy SỐ ĐÃ TÍNH từ convo.js, không tự tính lại (không bao giờ lệch với game)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 41,
+   "mục": "Bật ô soi thì xóm + MỌI thứ dán cứng vào màn hình đều nhích sang trái",
+   "đạt": "✅",
+   "bằng chứng": "đủ 10 thứ"
+  },
+  {
+   "#": 42,
+   "mục": "Ô soi bật là máy chủ trả thêm số thật (mất bao lâu · thử qua não nào · trả lời tiếng gì)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 43,
+   "mục": "LINK CHÍNH mặc định TẮT ô soi; bản thử bật sẵn; ?soi=0 tắt được",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 44,
+   "mục": "LƯỚI AN TOÀN: câu mới nhất LUÔN có mặt trong tin nhắn gửi AI, kể cả khi chỗ gọi quên đẩy vào lịch sử",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 45,
+   "mục": "Luật \"ĐÁP LẠI CÂU VỪA NÓI\" đặt Ở CUỐI CÙNG (chỗ mô hình nhớ rõ nhất) và TRÍCH nguyên văn",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 46,
+   "mục": "Cấm lôi lại nghi vấn cũ đã hỏi rồi + cấm mở đầu hai lượt liền giống nhau",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 47,
+   "mục": "Máy bắt lặp bắt luôn kiểu \"mở đầu giống hệt\" (không chỉ trùng cả câu)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 48,
+   "mục": "Chuyện riêng của nhân vật phải NHƯỜNG chỗ cho câu người chơi vừa nói (cả 3 nhà)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  },
+  {
+   "#": 49,
+   "mục": "Bộ đo bắt chước ĐÚNG máy khách thật (đẩy câu vào lịch sử trước khi gọi)",
+   "đạt": "✅",
+   "bằng chứng": ""
+  }
+ ]
+}
